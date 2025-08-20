@@ -7,12 +7,18 @@ import RecipeDetails from "./pages/RecipeDetails";
 function App() {
   return (
     <Router>
-      <Header />
-      <Routes>
-        <Route path="/" element={<Home />} />
-        <Route path="/recipe/:id" element={<RecipeDetails />} />
-      </Routes>
-      <Footer />
+      {/* Header always visible */}
+      <Header />  
+
+      <main style={{ minHeight: "80vh", padding: "20px" }}>
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/recipe/:id" element={<RecipeDetails />} />
+        </Routes>
+      </main>
+
+      {/* Footer always visible */}
+      <Footer />  
     </Router>
   );
 }
